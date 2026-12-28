@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="Alperen Berke Çetinkaya, computer engineer: embedded, AI agents, vision" width="100%">
 
-I am a computer engineer who recently graduated. I build small tools for firmware, coding agents and computer vision, and I work on search in Turkish legal texts. Each README shows how the tool was tested and when you should not use it.
+I am a computer engineer who recently graduated. I build small tools for firmware, coding agents and computer vision, and I work on search in Turkish legal texts.
 
 ## Research
 
@@ -26,10 +26,13 @@ I am a computer engineer who recently graduated. I build small tools for firmwar
 
 ## Vision and AI safety
 
+<a href="https://axelabc00.github.io/Avak/"><img src="assets/avak.jpg" alt="Avak: a 3D replay of a drone flight over a roundabout, with a frame around every vehicle the detector found" width="100%"></a>
+
+[**Avak**](https://github.com/AxelABC00/Avak) watches a drone's object detector and says when the drone should stop and wait. [Open the 3D replay](https://axelabc00.github.io/Avak/) (Python, YOLO11, three.js).
+
 | | What it does | Built with |
 |---|---|---|
 | [**irst-lab**](https://github.com/AxelABC00/irst-lab) · [live demo](https://axelabc00.github.io/irst-lab/) | Compares classical infrared small-target detectors with a tiny CNN, in the browser | JavaScript, PyTorch, ONNX |
-| [**Avak**](https://github.com/AxelABC00/Avak) | Watches a drone's object detector at run time and collects evidence for a safety argument (in progress) | Python, YOLO11 |
 | [**TRADES on CIFAR-10**](https://github.com/AxelABC00/Adversarial-Robustness-in-Deep-Learning-A-TRADES-Defense-Implementation-on-CIFAR-10) | Compares a standard and an adversarially trained ResNet18 under attack | PyTorch, Gradio |
 | [**target-tracking-suite**](https://github.com/AxelABC00/target-tracking-suite) | Keeps a selected object locked in live video | OpenCV, YOLOv8 |
 
