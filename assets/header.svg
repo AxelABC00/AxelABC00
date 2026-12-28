@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-labelledby="t d">
+<title id="t">Alperen Berke Çetinkaya</title><desc id="d">Computer engineer. Embedded systems, AI agent tooling, computer vision.</desc>
+<style>
+.n{font:700 50px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:-1px}
+.s{font:400 21px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d1d9}
+.k{font:400 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e}
+.c{animation:b 1.1s steps(2,start) infinite}@keyframes b{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.c{animation:none}}
+</style>
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#ff4d6d"/><stop offset=".2" stop-color="#ffb020"/><stop offset=".4" stop-color="#3ddc84"/><stop offset=".6" stop-color="#22c3ff"/><stop offset=".8" stop-color="#9b6bff"/><stop offset="1" stop-color="#ff4d6d"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1000 0" dur="9s" repeatCount="indefinite"/>
+</linearGradient>
+<filter id="f" x="-5%" y="-15%" width="110%" height="130%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect x="14" y="14" width="972" height="222" rx="16" fill="none" stroke="url(#g)" stroke-width="7" opacity=".55" filter="url(#f)"/>
+<rect x="14" y="14" width="972" height="222" rx="16" fill="#0d1117" stroke="url(#g)" stroke-width="2.5"/>
+<text x="56" y="70" class="k">$ whoami</text>
+<text x="54" y="126" class="n" fill="url(#g)">Alperen Berke Çetinkaya</text>
+<text x="56" y="168" class="s">computer engineer: embedded, AI agents, vision</text>
+<text x="56" y="206" class="k">$ <tspan class="c" fill="#c9d1d9">▋</tspan></text>
+</svg>
