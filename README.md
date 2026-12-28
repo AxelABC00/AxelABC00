@@ -4,13 +4,17 @@ I am a computer engineer who recently graduated. I build small tools for firmwar
 
 ## Tools
 
-| | What it does | Built with |
-|---|---|---|
-| [**flashcut**](https://github.com/AxelABC00/flashcut) | Cuts the power at every flash write of your storage code, on your PC, and shows which cut loses data | C99 |
-| [**fwdelta**](https://github.com/AxelABC00/fwdelta) | Tells you, your CI or your coding agent what made the firmware grow | Python, MCP |
-| [**gozcu**](https://github.com/AxelABC00/gozcu) | A live board of your Claude Code sessions: who is working, who is waiting for you, and what they asked | Node.js |
+<a href="https://github.com/AxelABC00/flashcut"><img src="assets/flashcut.svg" alt="flashcut: a flash chip loses power in the middle of a write; naive: FAIL 60 of 67, logstore: PASS 28,612 checked" width="100%"></a>
 
-<a href="https://github.com/AxelABC00/gozcu"><img src="https://raw.githubusercontent.com/AxelABC00/gozcu/main/docs/board-en.jpg" alt="gozcu: a cork board with a card for each open session" width="100%"></a>
+[**flashcut**](https://github.com/AxelABC00/flashcut) cuts the power at every flash write of your storage code, on your PC, and shows which cut loses data (C99).
+
+<a href="https://github.com/AxelABC00/fwdelta"><img src="assets/fwdelta.svg" alt="fwdelta: two firmware builds as memory maps; the new one is 432 bytes larger and vTaskDelete added 352 of them" width="100%"></a>
+
+[**fwdelta**](https://github.com/AxelABC00/fwdelta) tells you, your CI or your coding agent what made the firmware grow (Python, MCP).
+
+<a href="https://github.com/AxelABC00/gozcu"><img src="assets/gozcu.svg" alt="gozcu: session cards on a cork board move between Working and Waiting for you" width="100%"></a>
+
+[**gozcu**](https://github.com/AxelABC00/gozcu) is a live board of your Claude Code sessions: who is working, who is waiting for you, and what they asked (Node.js).
 
 ## Vision and AI safety
 
