@@ -1,6 +1,12 @@
 <img src="assets/header.svg" alt="Alperen Berke Çetinkaya, computer engineer: embedded, AI agents, vision" width="100%">
 
-I am a computer engineer who recently graduated. I build small tools for firmware, coding agents and computer vision. Each README shows how the tool was tested and when you should not use it.
+I am a computer engineer who recently graduated. I build small tools for firmware, coding agents and computer vision, and I work on search in Turkish legal texts. Each README shows how the tool was tested and when you should not use it.
+
+## Research
+
+**[TurkLegalRAG](https://doi.org/10.1109/UBMK71847.2026.11745244)** (IEEE UBMK 2026, first author): a dataset and a search pipeline that find the right article of Turkish law for a question asked in plain Turkish. The right article is in the first ten results for 95.3% of 446 test questions.
+
+[![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FCtnkyaABC%2Fturkish-law-corpus&query=%24.downloads&label=downloads%20last%20month&logo=huggingface&color=ff9d00)](https://huggingface.co/datasets/CtnkyaABC/turkish-law-corpus) The data is open on Hugging Face: [**turkish-law-corpus**](https://huggingface.co/datasets/CtnkyaABC/turkish-law-corpus), 106 statutes in 16,001 passages, 5,011 question and answer pairs and the test set.
 
 ## Tools
 
