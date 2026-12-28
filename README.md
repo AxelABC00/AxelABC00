@@ -8,6 +8,8 @@ I am a computer engineer who recently graduated. I build small tools for firmwar
 
 [![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FCtnkyaABC%2Fturkish-law-corpus&query=%24.downloads&label=downloads%20last%20month&logo=huggingface&color=ff9d00)](https://huggingface.co/datasets/CtnkyaABC/turkish-law-corpus) The data is open on Hugging Face: [**turkish-law-corpus**](https://huggingface.co/datasets/CtnkyaABC/turkish-law-corpus), 106 statutes in 16,001 passages, 5,011 question and answer pairs and the test set.
 
+**[Transformative Technologies in Neurosurgery](https://doi.org/10.1109/IISEC69317.2026.11418476)** (IEEE IISEC 2026, second author): a systematic review of 18 studies on deep learning for brain MRI segmentation and on extended reality in the operating room.
+
 ## Tools
 
 <a href="https://github.com/AxelABC00/flashcut"><img src="assets/flashcut.svg" alt="flashcut: a flash chip loses power in the middle of a write; naive: FAIL 60 of 67, logstore: PASS 28,612 checked" width="100%"></a>
