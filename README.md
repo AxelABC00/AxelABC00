@@ -24,6 +24,12 @@ I am a computer engineer who recently graduated. I build small tools for firmwar
 
 [**gozcu**](https://github.com/AxelABC00/gozcu) is a live board of your Claude Code sessions: who is working, who is waiting for you, and what they asked (Node.js).
 
+## Open data
+
+<a href="https://axelabc00.github.io/borc-haritasi/?dil=en"><img src="assets/borc-haritasi.jpg" alt="A map of Türkiye's 81 provinces, coloured by the share of personal loans in legal follow-up in September 2026" width="100%"></a>
+
+[**borc-haritasi**](https://github.com/AxelABC00/borc-haritasi) maps card debt, loans, savings and gold accounts per person in Türkiye's 81 provinces since 2009, in today's money. [Open the map](https://axelabc00.github.io/borc-haritasi/?dil=en) (Python, JavaScript).
+
 ## Vision and AI safety
 
 <a href="https://axelabc00.github.io/Avak/"><img src="assets/avak.jpg" alt="Avak: a 3D replay of a drone flight over a roundabout, with a frame around every vehicle the detector found" width="100%"></a>
