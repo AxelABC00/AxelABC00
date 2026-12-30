@@ -12,6 +12,10 @@ I am a computer engineer who recently graduated. I build small tools for firmwar
 
 ## Tools
 
+<a href="https://axelabc00.github.io/demli/"><img src="assets/demli.jpg" alt="Demli: four glasses of Turkish tea on a copper tray, each labelled with a Claude Code session; one glass for every session" width="100%"></a>
+
+[**Demli**](https://github.com/AxelABC00/demli) shows your open Claude Code sessions as glasses of tea on your Mac's desktop. A spoon taps the glass when Claude is waiting for you, and steam means the prompt cache is still warm. [Try the tray in your browser](https://axelabc00.github.io/demli/) (Swift, three.js).
+
 <a href="https://github.com/AxelABC00/flashcut"><img src="assets/flashcut.svg" alt="flashcut: a flash chip loses power in the middle of a write; naive: FAIL 60 of 67, logstore: PASS 28,612 checked" width="100%"></a>
 
 [**flashcut**](https://github.com/AxelABC00/flashcut) cuts the power at every flash write of your storage code, on your PC, and shows which cut loses data (C99).
