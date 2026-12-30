@@ -2,49 +2,43 @@
 
 I am a computer engineer who recently graduated. I build small tools for firmware, coding agents and computer vision, and I work on search in Turkish legal texts.
 
+**Try one in your browser, nothing to install:** [a tray of tea for your coding sessions](https://axelabc00.github.io/demli/) · [the debt map of Türkiye](https://axelabc00.github.io/borc-haritasi/?dil=en) · [a 3D drone flight](https://axelabc00.github.io/Avak/) · [an infrared target detector](https://axelabc00.github.io/irst-lab/) · [a farm run by robots](https://axelabc00.github.io/)
+
 ## Research
 
-**[TurkLegalRAG](https://doi.org/10.1109/UBMK71847.2026.11745244)** (IEEE UBMK 2026, first author): a dataset and a search pipeline that find the right article of Turkish law for a question asked in plain Turkish. The right article is in the first ten results for 95.3% of 446 test questions.
+<a href="https://doi.org/10.1109/UBMK71847.2026.11745244"><img src="assets/turklegalrag.svg" alt="TurkLegalRAG: three questions from the test set in plain Turkish, each with the article of Turkish law that answers it, found on a shelf of 106 statutes" width="100%"></a>
 
-[![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FCtnkyaABC%2Fturkish-law-corpus&query=%24.downloads&label=downloads%20last%20month&logo=huggingface&color=ff9d00)](https://huggingface.co/datasets/CtnkyaABC/turkish-law-corpus) The data is open on Hugging Face: [**turkish-law-corpus**](https://huggingface.co/datasets/CtnkyaABC/turkish-law-corpus), 106 statutes in 16,001 passages, 5,011 question and answer pairs and the test set.
+**[TurkLegalRAG](https://doi.org/10.1109/UBMK71847.2026.11745244)** (IEEE UBMK 2026, first author) finds the right article of Turkish law for a question asked in plain Turkish. The data is open on Hugging Face: [**turkish-law-corpus**](https://huggingface.co/datasets/CtnkyaABC/turkish-law-corpus), with 16,001 passages, 5,011 question and answer pairs and the test set. [![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2FCtnkyaABC%2Fturkish-law-corpus&query=%24.downloads&label=downloads%20last%20month&logo=huggingface&color=ff9d00)](https://huggingface.co/datasets/CtnkyaABC/turkish-law-corpus)
 
-**[Transformative Technologies in Neurosurgery](https://doi.org/10.1109/IISEC69317.2026.11418476)** (IEEE IISEC 2026, second author): a systematic review of 18 studies on deep learning for brain MRI segmentation and on extended reality in the operating room.
+**[Transformative Technologies in Neurosurgery](https://doi.org/10.1109/IISEC69317.2026.11418476)** (IEEE IISEC 2026, second author) is a systematic review of 18 studies on deep learning for brain MRI segmentation and on extended reality in the operating room.
 
 ## Tools
 
-<a href="https://axelabc00.github.io/demli/"><img src="assets/demli.jpg" alt="Demli: four glasses of Turkish tea on a copper tray, each labelled with a Claude Code session; one glass for every session" width="100%"></a>
+<a href="https://axelabc00.github.io/demli/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/demli.jpg"><img src="assets/demli.webp" alt="Demli: a glass of Turkish tea stands for a Claude Code session; the spoon taps it when Claude is waiting, and a copper tray holds one glass for every session" width="100%"></picture></a>
 
-[**Demli**](https://github.com/AxelABC00/demli) shows your open Claude Code sessions as glasses of tea on your Mac's desktop. A spoon taps the glass when Claude is waiting for you, and steam means the prompt cache is still warm. [Try the tray in your browser](https://axelabc00.github.io/demli/) (Swift, three.js).
+[**Demli**](https://github.com/AxelABC00/demli) shows your open Claude Code sessions as glasses of tea on your Mac's desktop. The spoon taps the glass when Claude is waiting for you, and steam means the prompt cache is still warm. [Try the tray in your browser](https://axelabc00.github.io/demli/) (Swift, three.js).
 
-<a href="https://github.com/AxelABC00/flashcut"><img src="assets/flashcut.svg" alt="flashcut: a flash chip loses power in the middle of a write; naive: FAIL 60 of 67, logstore: PASS 28,612 checked" width="100%"></a>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/AxelABC00/flashcut"><img src="assets/flashcut.svg" alt="flashcut: a flash chip loses power in the middle of a write; naive: FAIL 60 of 67, logstore: PASS 28,612 checked" width="100%"></a><br><a href="https://github.com/AxelABC00/flashcut"><b>flashcut</b></a> cuts the power at every flash write of your storage code, on your PC, and shows which cut loses data (C99).</td>
+<td width="50%" valign="top"><a href="https://github.com/AxelABC00/fwdelta"><img src="assets/fwdelta.svg" alt="fwdelta: two firmware builds as memory maps; the new one is 432 bytes larger and vTaskDelete added 352 of them" width="100%"></a><br><a href="https://github.com/AxelABC00/fwdelta"><b>fwdelta</b></a> tells you, your CI or your coding agent what made the firmware grow (Python, MCP).</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/AxelABC00/gozcu"><img src="assets/gozcu.svg" alt="gozcu: session cards on a cork board move between Working and Waiting for you" width="100%"></a><br><a href="https://github.com/AxelABC00/gozcu"><b>gozcu</b></a> is a live board of your Claude Code sessions: who is working, who is waiting for you, and what they asked (Node.js).</td>
+<td width="50%" valign="top"><a href="https://axelabc00.github.io/irst-lab/"><img src="assets/irst-lab.jpg" alt="irst-lab: a synthetic infrared scene with three targets, and what a classical filter finds in it" width="100%"></a><br><a href="https://github.com/AxelABC00/irst-lab"><b>irst-lab</b></a> compares classical infrared small-target detectors with a tiny CNN, <a href="https://axelabc00.github.io/irst-lab/">in the browser</a> (JavaScript, PyTorch, ONNX).</td>
+</tr>
+</table>
 
-[**flashcut**](https://github.com/AxelABC00/flashcut) cuts the power at every flash write of your storage code, on your PC, and shows which cut loses data (C99).
+## Open data and vision
 
-<a href="https://github.com/AxelABC00/fwdelta"><img src="assets/fwdelta.svg" alt="fwdelta: two firmware builds as memory maps; the new one is 432 bytes larger and vTaskDelete added 352 of them" width="100%"></a>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://axelabc00.github.io/borc-haritasi/?dil=en"><img src="assets/borc-haritasi.jpg" alt="A map of Türkiye's 81 provinces, coloured by the share of personal loans in legal follow-up in September 2026" width="100%"></a><br><a href="https://github.com/AxelABC00/borc-haritasi"><b>borc-haritasi</b></a> maps card debt, loans, savings and gold per person in Türkiye's 81 provinces since 2009, in today's money. <a href="https://axelabc00.github.io/borc-haritasi/?dil=en">Open the map</a> (Python, JavaScript).</td>
+<td width="50%" valign="top"><a href="https://axelabc00.github.io/Avak/"><img src="assets/avak.jpg" alt="Avak: a 3D replay of a drone flight over a roundabout, with a frame around every vehicle the detector found" width="100%"></a><br><a href="https://github.com/AxelABC00/Avak"><b>Avak</b></a> watches a drone's object detector and says when the drone should stop and wait. <a href="https://axelabc00.github.io/Avak/">Open the 3D replay</a> (Python, YOLO11, three.js).</td>
+</tr>
+</table>
 
-[**fwdelta**](https://github.com/AxelABC00/fwdelta) tells you, your CI or your coding agent what made the firmware grow (Python, MCP).
-
-<a href="https://github.com/AxelABC00/gozcu"><img src="assets/gozcu.svg" alt="gozcu: session cards on a cork board move between Working and Waiting for you" width="100%"></a>
-
-[**gozcu**](https://github.com/AxelABC00/gozcu) is a live board of your Claude Code sessions: who is working, who is waiting for you, and what they asked (Node.js).
-
-## Open data
-
-<a href="https://axelabc00.github.io/borc-haritasi/?dil=en"><img src="assets/borc-haritasi.jpg" alt="A map of Türkiye's 81 provinces, coloured by the share of personal loans in legal follow-up in September 2026" width="100%"></a>
-
-[**borc-haritasi**](https://github.com/AxelABC00/borc-haritasi) maps card debt, loans, savings and gold accounts per person in Türkiye's 81 provinces since 2009, in today's money. [Open the map](https://axelabc00.github.io/borc-haritasi/?dil=en) (Python, JavaScript).
-
-## Vision and AI safety
-
-<a href="https://axelabc00.github.io/Avak/"><img src="assets/avak.jpg" alt="Avak: a 3D replay of a drone flight over a roundabout, with a frame around every vehicle the detector found" width="100%"></a>
-
-[**Avak**](https://github.com/AxelABC00/Avak) watches a drone's object detector and says when the drone should stop and wait. [Open the 3D replay](https://axelabc00.github.io/Avak/) (Python, YOLO11, three.js).
-
-| | What it does | Built with |
-|---|---|---|
-| [**irst-lab**](https://github.com/AxelABC00/irst-lab) · [live demo](https://axelabc00.github.io/irst-lab/) | Compares classical infrared small-target detectors with a tiny CNN, in the browser | JavaScript, PyTorch, ONNX |
-| [**TRADES on CIFAR-10**](https://github.com/AxelABC00/Adversarial-Robustness-in-Deep-Learning-A-TRADES-Defense-Implementation-on-CIFAR-10) | Compares a standard and an adversarially trained ResNet18 under attack | PyTorch, Gradio |
-| [**target-tracking-suite**](https://github.com/AxelABC00/target-tracking-suite) | Keeps a selected object locked in live video | OpenCV, YOLOv8 |
+Also: [**TRADES on CIFAR-10**](https://github.com/AxelABC00/Adversarial-Robustness-in-Deep-Learning-A-TRADES-Defense-Implementation-on-CIFAR-10) compares a standard and an adversarially trained ResNet18 under attack (PyTorch), and [**target-tracking-suite**](https://github.com/AxelABC00/target-tracking-suite) keeps a selected object locked in live video (OpenCV, YOLOv8).
 
 ## Games
 
